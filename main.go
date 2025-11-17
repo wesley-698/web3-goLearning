@@ -403,7 +403,7 @@ func (t *MtkStakingTester) RunAllTests() error {
 		name string
 		test func() error
 	}{
-		//{"质押测试", t.TestStaking},
+		{"质押测试", t.TestStaking},
 		//{"查询测试", t.TestQueries},
 		{"提现测试", t.TestWithdrawals},
 		//{"边界测试", t.TestBoundaryConditions},
